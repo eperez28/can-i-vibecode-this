@@ -1,0 +1,4 @@
+interface:
+  display_name: "Can I Vibecode This?"
+  short_description: "Scan Gmail for apps worth replacing"
+  default_prompt: "Use $can-i-vibecode-this to scan my connected Gmail for software subscriptions and rank what I should build, replace, or keep."
